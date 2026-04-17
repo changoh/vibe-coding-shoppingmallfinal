@@ -1,0 +1,11 @@
+{
+  "name": "hago",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cd server && node src/server.js",
+    "heroku-postbuild": "cd server && npm install --production"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}

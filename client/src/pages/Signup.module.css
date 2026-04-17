@@ -1,0 +1,193 @@
+.page {
+  min-height: 100vh;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px 60px;
+}
+
+.form {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* 로고 */
+.logo {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 32px;
+  font-family: 'Arial Black', Arial, sans-serif;
+}
+.logoC { color: #e8252a; }
+.logoO1 { color: #f07c22; }
+.logoU { color: #f8c500; }
+.logoP { color: #5cb531; }
+.logoA { color: #0073cf; }
+.logoN { color: #7b52ab; }
+.logoG { color: #e8252a; }
+
+.subtitle {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 14px;
+}
+
+/* 입력 필드 */
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #ccc;
+  margin-bottom: 24px;
+}
+
+.inputWrap {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  background: #fff;
+}
+
+.inputWrap:last-child {
+  border-bottom: none;
+}
+
+.icon {
+  width: 44px;
+  text-align: center;
+  font-size: 16px;
+  color: #aaa;
+  flex-shrink: 0;
+  border-right: 1px solid #ccc;
+  padding: 14px 0;
+}
+
+.inputWrap input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 12px;
+  font-size: 14px;
+  color: #333;
+  background: transparent;
+}
+
+.inputWrap input::placeholder {
+  color: #bbb;
+}
+
+/* 전체 동의 */
+.agreeAll {
+  margin-bottom: 14px;
+}
+
+.agreeAllLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.agreeAllLabel input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.agreeAllLabel span {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+}
+
+.agreeAllDesc {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.6;
+  padding-left: 24px;
+}
+
+/* 개별 약관 */
+.termsList {
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.termItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+}
+
+.termItem input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.termLabel {
+  flex: 1;
+}
+
+.arrow {
+  font-size: 18px;
+  color: #aaa;
+  line-height: 1;
+}
+
+.termIndent {
+  padding-left: 24px;
+}
+
+/* 개인정보 링크 */
+.privacyLink {
+  font-size: 12px;
+  color: #555;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* 에러 */
+.error {
+  font-size: 13px;
+  color: #e8252a;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* 가입 버튼 */
+.submitBtn {
+  width: 100%;
+  padding: 16px;
+  background: #1a6af4;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #1559d4;
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

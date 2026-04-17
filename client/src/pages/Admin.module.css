@@ -1,0 +1,123 @@
+* { box-sizing: border-box; }
+
+.root {
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+
+/* ── Header ── */
+.header {
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fff;
+  cursor: pointer;
+}
+.badge {
+  background: #e53935;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 2px;
+  letter-spacing: 0.5px;
+}
+.headerRight {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.userName { font-size: 13px; color: #aaa; }
+.backBtn {
+  background: none;
+  border: 1px solid #444;
+  color: #aaa;
+  font-size: 12px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.backBtn:hover { border-color: #aaa; color: #fff; }
+
+/* ── Main ── */
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+.inner {}
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111;
+  margin: 0 0 6px;
+}
+.sub {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 36px;
+}
+
+/* ── Grid ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  padding: 32px 28px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+.card:hover {
+  border-color: #111;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+.cardIcon { color: #111; margin-bottom: 4px; }
+.cardLabel {
+  font-size: 17px;
+  font-weight: 800;
+  color: #111;
+  margin: 0;
+}
+.cardDesc {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+.cardArrow {
+  position: absolute;
+  top: 28px;
+  right: 24px;
+  font-size: 18px;
+  color: #ccc;
+  transition: all 0.15s;
+}
+.card:hover .cardArrow { color: #111; right: 20px; }

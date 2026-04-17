@@ -1,0 +1,205 @@
+.root {
+  min-height: 100vh;
+  background: #f8f8f6;
+}
+
+.loadingPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #888;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.inner {}
+
+/* 페이지 헤더 */
+.pageHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.pageTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.totalCount {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* ── 상태 탭 ── */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar { display: none; }
+
+.tab {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+  margin-bottom: -1px;
+}
+
+.tab:hover { color: #333; }
+
+.tabActive {
+  color: #111;
+  font-weight: 700;
+  border-bottom-color: #111;
+}
+
+.tabCount {
+  margin-left: 3px;
+  font-size: 0.78rem;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+/* ── 빈 상태 ── */
+.empty {
+  padding: 60px 0;
+  text-align: center;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* ── 테이블 ── */
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.table thead tr {
+  background: #fafafa;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  white-space: nowrap;
+}
+
+.row {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.1s;
+}
+
+.row:last-child { border-bottom: none; }
+
+.row:hover { background: #fafafa; }
+
+.table td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  color: #222;
+}
+
+/* 컬럼별 스타일 */
+.orderId {
+  font-family: monospace;
+  font-size: 0.82rem;
+  color: #666;
+  white-space: nowrap;
+}
+
+.date {
+  white-space: nowrap;
+  color: #555;
+  font-size: 0.83rem;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.username {
+  font-weight: 600;
+  color: #111;
+}
+
+.email {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+.product {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.extra {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.price {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.payment {
+  white-space: nowrap;
+  color: #555;
+}
+
+/* ── 상태 select ── */
+.statusSelect {
+  appearance: none;
+  border: none;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.15s;
+}
+
+.statusSelect:hover { opacity: 0.85; }
+
+.statusSelect.pending   { background: #fef3c7; color: #b45309; }
+.statusSelect.confirmed { background: #dbeafe; color: #1d4ed8; }
+.statusSelect.shipping  { background: #ede9fe; color: #6d28d9; }
+.statusSelect.delivered { background: #d1fae5; color: #065f46; }
+.statusSelect.cancelled { background: #f3f4f6; color: #4b5563; }
